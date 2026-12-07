@@ -43,7 +43,7 @@
 		"postcss": "8.5.33",
 		"postcss-load-config": "6.0.1",
 		"prettier": "3.10.1",
-		"prettier-plugin-svelte": "3.5.2",
+		"prettier-plugin-svelte": "4.2.0",
 		"schema-dts": "2.1.0",
 		"sitemaps": "2.0.6",
 		"svelte-check": "4.7.8",
