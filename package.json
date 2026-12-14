@@ -36,7 +36,7 @@
 		"eslint": "10.16.0",
 		"eslint-config-prettier": "10.1.9",
 		"eslint-plugin-svelte": "3.24.1",
-		"globals": "17.14.0",
+		"globals": "17.15.0",
 		"globby": "16.2.4",
 		"husky": "9.1.7",
 		"lint-staged": "17.6.3",
